@@ -24,7 +24,7 @@ from homeassistant.const import UnitOfPower
 from homeassistant.core import callback
 from homeassistant.helpers import device_registry as dr
 from homeassistant.util import dt as dt_util
-from netzooe_eservice_api.constants import ConsentsStatus
+from netzooe_eservice_api.constants import ConsentStatus
 from netzooe_eservice_api.constants import Granularity
 
 from .const import DOMAIN
@@ -42,7 +42,7 @@ if TYPE_CHECKING:
 
     from homeassistant.core import HomeAssistant
     from homeassistant.helpers.device_registry import DeviceInfo
-    from homeassistant.helpers.entity_platform import AddEntitiesCallback
+    from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
     from homeassistant.helpers.typing import StateType
 
     from .coordinator import NetzOOEeServiceConfigEntry
@@ -127,7 +127,7 @@ class NetzOOEeServiceAggregatedSensorEntity(NetzOOEeServiceSensorEntity):
                 value
                 for device_identifier, data in self.coordinator.data.items()
                 if device_identifier.startswith(prefix)
-                and (data["status"] == ConsentsStatus.ACTIVE.value or self.coordinator.show_revoked_energy_communities)
+                and (data["status"] == ConsentStatus.ACTIVE.value or self.coordinator.show_revoked_energy_communities)
                 and isinstance(value := self.entity_description.value_fn(data), float)
             ),
             start=0.0,
@@ -156,10 +156,10 @@ class NetzOOEeServiceSensorEntityDescription(SensorEntityDescription):
     """Class describing Netz OÖ eService sensor entities."""
 
     entity_class: type[NetzOOEeServiceSensorEntity] = NetzOOEeServiceSensorEntity
+    # Returns the state from the device data.
     value_fn: Callable[[Mapping[str, Any]], StateType | date]
-    """Return the state from the device data."""
+    # Returns the extra state attributes from the device data.
     extra_state_attributes_fn: Callable[[Mapping[str, Any]], Mapping[str, Any] | None] = _no_attributes
-    """Return the extra state attributes from the device data."""
 
 
 def _status(data: Mapping[str, Any]) -> str | None:
@@ -281,32 +281,47 @@ def _trend_descriptions(key: Literal["monthly", "yearly"], /) -> list[NetzOOEeSe
     """Return the sensors of the monthly or yearly consumption trend of a meter point."""
     trend: str = f"{key}Trend"
 
-    def period(name: str, consumption: str, timerange: str) -> NetzOOEeServiceSensorEntityDescription:
+    def period(name: str, consumption: str) -> NetzOOEeServiceSensorEntityDescription:
         """Return the consumption sensor of one period of the trend."""
+
+        def value(data: Mapping[str, Any]) -> float | None:
+            """Return the energy of the period, or `None` without the trend."""
+            return data[trend][consumption]["sum"] if data[trend] else None
+
+        def attributes(data: Mapping[str, Any]) -> Mapping[str, Any]:
+            """Return the energy per day, the number of days and the time range of the period."""
+            if not data[trend]:
+                return {}
+
+            return {
+                "per_day": data[trend][consumption]["perDay"],
+                "days": data[trend][consumption]["days"],
+                "from": data[trend][consumption]["from"],
+                "to": data[trend][consumption]["to"],
+            }
+
         return NetzOOEeServiceSensorEntityDescription(
             device_class=SensorDeviceClass.ENERGY,
             key=f"{key}_trend_{name}",
             native_unit_of_measurement=UnitOfEnergy.KILO_WATT_HOUR,
             state_class=SensorStateClass.TOTAL,
             translation_key=f"{key}_trend_{name}",
-            value_fn=lambda data: data[trend][consumption]["sum"],
-            extra_state_attributes_fn=lambda data: {
-                "per_day": data[trend][consumption]["perDay"],
-                "days": data[trend][consumption]["days"],
-                "from": data[trend][timerange]["from"],
-                "to": data[trend][timerange]["to"],
-            },
+            value_fn=value,
+            extra_state_attributes_fn=attributes,
         )
 
-    def change(data: Mapping[str, Any]) -> float:
-        """Return the change of the new period compared to the old one in percent."""
+    def change(data: Mapping[str, Any]) -> float | None:
+        """Return the change of the new period compared to the old one in percent, or `None` without the trend."""
+        if not data[trend]:
+            return None
+
         new: float = data[trend]["consumptionNew"]["sum"]
         old: float = data[trend]["consumptionOld"]["sum"]
         return (new - old) / old * 100 if old > 0 else 0
 
     return [
-        period("new", "consumptionNew", "timerangeNew"),
-        period("old", "consumptionOld", "timerangeOld"),
+        period("new", "consumptionNew"),
+        period("old", "consumptionOld"),
         NetzOOEeServiceSensorEntityDescription(
             key=f"{key}_trend",
             native_unit_of_measurement=PERCENTAGE,
@@ -517,7 +532,7 @@ SENSOR_TYPES: Final[dict[str, list[NetzOOEeServiceSensorEntityDescription]]] = {
 async def async_setup_entry(
     hass: HomeAssistant,  # noqa: ARG001
     entry: NetzOOEeServiceConfigEntry,
-    async_add_entities: AddEntitiesCallback,
+    async_add_entities: AddConfigEntryEntitiesCallback,
 ) -> None:
     """Set up the sensors of all devices from a config entry and add the sensors of new devices after updates."""
     coordinator: NetzOOEeServiceDataUpdateCoordinator = entry.runtime_data

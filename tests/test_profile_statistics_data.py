@@ -12,7 +12,7 @@ from typing import Final
 from zoneinfo import ZoneInfo
 
 MPAN: Final[str] = "AT0000000000000000000000011111112"
-ACCOUNT: Final[str] = "100000000001"
+ACCOUNT: Final[str] = "002"
 STATISTIC_ID: Final[str] = f"netzooe_eservice:{MPAN.lower()}_consumption_profile"
 DAY: Final[date] = date(2026, 6, 26)
 HOURS: Final[int] = 24
@@ -33,6 +33,7 @@ def profile_data(day: date, *, last_day: date | None = None) -> list[dict[str, A
     return [
         {
             "unit": "KWH",
+            "type": "ACTIVE_CURRENT",
             "granularity": "QUARTER_OF_AN_HOUR",
             "profileValues": values,
             "sum": {"value": len(values) * 0.25, "unit": "KWH"},
@@ -41,18 +42,12 @@ def profile_data(day: date, *, last_day: date | None = None) -> list[dict[str, A
 
 
 def profile_catalog(day: date, *, last_day: date | None = None) -> list[dict[str, Any]]:
-    """Return metadata for the synthetic point."""
+    """Return quarter-hour profile metadata for the synthetic point."""
     return [
         {
-            "contractAccountNumber": ACCOUNT,
-            "meterPointAdministrationNumber": MPAN,
-            "profiles": [
-                {
-                    "from": day.isoformat(),
-                    "to": (last_day or day).isoformat(),
-                    "profileType": "ACTIVE_CURRENT",
-                    "granularity": "QUARTER_OF_AN_HOUR",
-                }
-            ],
+            "from": day.isoformat(),
+            "to": (last_day or day).isoformat(),
+            "profileType": "ACTIVE_CURRENT",
+            "granularity": "QUARTER_OF_AN_HOUR",
         }
     ]

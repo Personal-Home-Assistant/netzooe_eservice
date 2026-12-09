@@ -20,8 +20,7 @@ from homeassistant.components.recorder.statistics import get_last_statistics
 from homeassistant.components.recorder.statistics import statistics_during_period
 from homeassistant.const import UnitOfEnergy
 from homeassistant.util import dt as dt_util
-from netzooe_eservice_api.api import Pod
-from netzooe_eservice_api.constants import ConsumptionsProfilesBranch
+from netzooe_eservice_api.api import ConsumptionsProfilePod
 from netzooe_eservice_api.constants import Granularity
 from netzooe_eservice_api.constants import ProfileType
 
@@ -68,14 +67,12 @@ class ProfileStatisticsImporter:
             msg: str = "Invalid dated energy price"
             raise ValueError(msg)
 
-    async def async_update(self) -> None:
-        """Import available quarter-hour profiles, aggregating complete UTC hours."""
-        points: list[dict[str, Any]] = await self.api.consumptions_profiles(
-            ConsumptionsProfilesBranch.ELECTRICITY,
-            active_only=True,
-        )
+    async def async_update(self, points: list[dict[str, Any]], /) -> None:
+        """Import active points' quarter-hour profiles as complete UTC hours."""
         for point in points:
-            for profile in point["profiles"]:
+            if not point["active"]:
+                continue
+            for profile in point.get("profiles", []):
                 if (
                     profile["profileType"] == ProfileType.ACTIVE_CURRENT.value
                     and profile["granularity"] == Granularity.QUARTER_OF_AN_HOUR.value
@@ -117,14 +114,15 @@ class ProfileStatisticsImporter:
             start = first
         baseline: float = anchor or 0.0
 
+        contract_account: str = point["contracts"][0]["contractAccount"]["contractAccountNumber"]
         values: IntervalValues = {}
         cursor: date = start
         while cursor <= last:
             batch_last: date = min(last, cursor + timedelta(days=PROFILE_BATCH_DAYS - 1))
-            response: list[dict[str, Any]] = await self.api.consumptions_profile(
-                [
-                    Pod(
-                        contract_account_number=point["contractAccountNumber"],
+            response: list[dict[str, Any]] = await self.api.consumptions_profile_active(
+                pods=[
+                    ConsumptionsProfilePod(
+                        contract_account_number=contract_account,
                         meter_point_administration_number=point["meterPointAdministrationNumber"],
                         profile_type=ProfileType.ACTIVE_CURRENT,
                         best_available_granularity=Granularity.QUARTER_OF_AN_HOUR,

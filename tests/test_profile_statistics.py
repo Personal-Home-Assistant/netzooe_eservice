@@ -22,13 +22,14 @@ from pytest_homeassistant.components.recorder.common import async_recorder_block
 
 from tests import next_update
 from tests import setup_integration
-from tests.const import API_URL
+from tests.const import MPAN_1
 from tests.const import NOW
 from tests.test_profile_statistics_data import ACCOUNT
 from tests.test_profile_statistics_data import CORRECTED_COST
 from tests.test_profile_statistics_data import DAY
 from tests.test_profile_statistics_data import HOURS
 from tests.test_profile_statistics_data import INITIAL_COST
+from tests.test_profile_statistics_data import MPAN
 from tests.test_profile_statistics_data import STATISTIC_ID
 from tests.test_profile_statistics_data import profile_catalog
 from tests.test_profile_statistics_data import profile_data
@@ -56,16 +57,22 @@ async def _statistics(
     return await recorder.async_add_executor_job(get_last_statistics, hass, 1000, statistic_id, convert_units, {"sum"})
 
 
+def _register_profile_catalog(fake_api: FakeNetzOOEeServiceAPI, profiles: list[dict[str, Any]]) -> None:
+    """Expose just one point's interval profiles while keeping the standard sensor data."""
+    fake_api.register_auth_request()
+    fake_api.register_requests(
+        pod_details={
+            MPAN_1: fake_api.account.pod_details[MPAN_1] | {"profiles": []},
+            MPAN: fake_api.account.pod_details[MPAN] | {"profiles": profiles},
+        },
+    )
+
+
 def _register(
     fake_api: FakeNetzOOEeServiceAPI, day: date, response: list[dict[str, Any]], *, last_day: date | None = None
 ) -> None:
     """Register synthetic metadata and interval responses."""
-    fake_api.register_auth_request()
-    fake_api.register_requests()
-    fake_api.aioclient_mock.get(
-        f"{API_URL}/v1.0/consumptions/profiles?branch=STROM&activeOnly=true",
-        json=profile_catalog(day, last_day=last_day),
-    )
+    _register_profile_catalog(fake_api, profile_catalog(day, last_day=last_day))
     fake_api.profile_responses[(ACCOUNT, "", day.isoformat(), day.isoformat())] = response
 
 
@@ -396,10 +403,8 @@ async def test_non_quarter_hour_profiles_are_skipped(
 ) -> None:
     """A daily-only meter must not be presented as a quarter-hour profile."""
     catalog: list[dict[str, Any]] = profile_catalog(DAY)
-    catalog[0]["profiles"][0]["granularity"] = "DAY"
-    fake_api.register_auth_request()
-    fake_api.register_requests()
-    fake_api.aioclient_mock.get(f"{API_URL}/v1.0/consumptions/profiles?branch=STROM&activeOnly=true", json=catalog)
+    catalog[0]["granularity"] = "DAY"
+    _register_profile_catalog(fake_api, catalog)
     await setup_integration(hass, mock_config_entry)
     assert await _statistics(hass, recorder_mock) == {}
 
