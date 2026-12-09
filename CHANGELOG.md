@@ -15,8 +15,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Restored sign-in and meter data after the portal migration. Existing entries can be reconfigured with the
+  portal email address and new password ([Issue #65][issue-65]).
+- Updated the consumption profile import to use the new portal data while preserving existing statistic IDs.
 - Fixed consumption profile imports blocking integration setup during Home Assistant startup while waiting for
   Recorder to commit queued statistics.
+
+[issue-65]: https://github.com/superbox-dev/netzooe_eservice/issues/65
 
 <!--start-->
 

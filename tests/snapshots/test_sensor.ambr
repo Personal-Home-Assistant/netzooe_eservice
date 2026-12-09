@@ -6336,7 +6336,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111111_last_month_peak_export_power',
@@ -6350,7 +6350,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum export power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -8912,7 +8912,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111112_last_month_peak_import_power',
@@ -8926,7 +8926,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum import power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -13194,25 +13194,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 10.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-01-26',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': None,
-          'sum': 600.0,
-          'to': '2026-06-16',
+          'sum': 610.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -13684,12 +13673,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-01-26',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -14814,25 +14799,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 1.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-05-21',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': 'day',
-          'sum': 3.0,
-          'to': '2026-06-16',
+          'sum': 4.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -15304,12 +15278,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-05-21',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -16879,7 +16849,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111111_last_month_peak_export_power',
@@ -16893,7 +16863,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum export power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -18561,25 +18531,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 10.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-01-26',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': None,
-          'sum': 600.0,
-          'to': '2026-06-16',
+          'sum': 610.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -19051,12 +19010,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-01-26',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -19568,7 +19523,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111112_last_month_peak_import_power',
@@ -19582,7 +19537,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum import power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -20181,25 +20136,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 1.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-05-21',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': 'day',
-          'sum': 3.0,
-          'to': '2026-06-16',
+          'sum': 4.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -20671,12 +20615,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-05-21',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -28053,7 +27993,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111111_last_month_peak_export_power',
@@ -28067,7 +28007,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum export power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -31260,7 +31200,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111112_last_month_peak_import_power',
@@ -31274,7 +31214,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum import power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -36173,25 +36113,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 10.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-01-26',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': None,
-          'sum': 600.0,
-          'to': '2026-06-16',
+          'sum': 610.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -36663,12 +36592,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-01-26',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -38454,25 +38379,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 1.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-05-21',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': 'day',
-          'sum': 3.0,
-          'to': '2026-06-16',
+          'sum': 4.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -38944,12 +38858,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-05-21',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -40519,7 +40429,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111111_last_month_peak_export_power',
@@ -40533,7 +40443,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum export power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -42832,25 +42742,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 10.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-01-26',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': None,
-          'sum': 600.0,
-          'to': '2026-06-16',
+          'sum': 610.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -43322,12 +43221,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-01-26',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -43839,7 +43734,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111112_last_month_peak_import_power',
@@ -43853,7 +43748,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum import power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -45113,25 +45008,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 1.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-05-21',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': 'day',
-          'sum': 3.0,
-          'to': '2026-06-16',
+          'sum': 4.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -45603,12 +45487,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-05-21',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -56299,7 +56179,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111111_last_month_peak_export_power',
@@ -56313,7 +56193,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum export power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -58875,7 +58755,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111112_last_month_peak_import_power',
@@ -58889,7 +58769,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum import power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -61464,7 +61344,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111113_last_month_peak_import_power',
@@ -61478,7 +61358,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111113) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111113) Maximum import power (previous month)',
       'meter_number': '5000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-06-01T00:00:00',
@@ -63430,7 +63310,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111114_last_month_peak_export_power',
@@ -63444,7 +63324,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111114) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111114) Maximum export power (previous month)',
       'meter_number': '6000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-05-01T00:00:00',
@@ -67102,25 +66982,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 10.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-01-26',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': None,
-          'sum': 600.0,
-          'to': '2026-06-16',
+          'sum': 610.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -67592,12 +67461,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-01-26',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -68722,25 +68587,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 1.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-05-21',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': 'day',
-          'sum': 3.0,
-          'to': '2026-06-16',
+          'sum': 4.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -69212,12 +69066,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-05-21',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -75405,7 +75255,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111111_last_month_peak_export_power',
@@ -75419,7 +75269,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum export power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -77087,25 +76937,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 10.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-01-26',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': None,
-          'sum': 600.0,
-          'to': '2026-06-16',
+          'sum': 610.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -77577,12 +77416,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-01-26',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -78094,7 +77929,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111112_last_month_peak_import_power',
@@ -78108,7 +77943,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum import power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -78707,25 +78542,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 1.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-05-21',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': 'day',
-          'sum': 3.0,
-          'to': '2026-06-16',
+          'sum': 4.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -79197,12 +79021,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-05-21',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -80761,7 +80581,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111113_last_month_peak_import_power',
@@ -80775,7 +80595,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111113) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111113) Maximum import power (previous month)',
       'meter_number': '5000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-06-01T00:00:00',
@@ -83400,7 +83220,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111114_last_month_peak_export_power',
@@ -83414,7 +83234,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111114) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111114) Maximum export power (previous month)',
       'meter_number': '6000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-05-01T00:00:00',
@@ -95142,7 +94962,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111111_last_month_peak_export_power',
@@ -95156,7 +94976,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum export power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -98349,7 +98169,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111112_last_month_peak_import_power',
@@ -98363,7 +98183,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum import power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -100938,7 +100758,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111113_last_month_peak_import_power',
@@ -100952,7 +100772,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111113) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111113) Maximum import power (previous month)',
       'meter_number': '5000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-06-01T00:00:00',
@@ -102904,7 +102724,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111114_last_month_peak_export_power',
@@ -102918,7 +102738,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111114) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111114) Maximum export power (previous month)',
       'meter_number': '6000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-05-01T00:00:00',
@@ -107207,25 +107027,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 10.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-01-26',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': None,
-          'sum': 600.0,
-          'to': '2026-06-16',
+          'sum': 610.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -107697,12 +107506,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-01-26',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -109488,25 +109293,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 1.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-05-21',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': 'day',
-          'sum': 3.0,
-          'to': '2026-06-16',
+          'sum': 4.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -109978,12 +109772,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-05-21',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -116171,7 +115961,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111111_last_month_peak_export_power',
@@ -116185,7 +115975,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111111) Maximum export power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -118484,25 +118274,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 10.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-01-26',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': None,
-          'sum': 600.0,
-          'to': '2026-06-16',
+          'sum': 610.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -118974,12 +118753,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-01-26',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -119491,7 +119266,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111112_last_month_peak_import_power',
@@ -119505,7 +119280,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111112) Maximum import power (previous month)',
       'meter_number': '3000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-09-01T00:00:00',
@@ -120765,25 +120540,14 @@
       'timeline': list([
         dict({
           'average': None,
-          'from': '2026-06-17',
-          'maximum': None,
-          'maximum_timestamp': None,
-          'minimum': None,
-          'minimum_timestamp': None,
-          'resolution': None,
-          'sum': 1.0,
-          'to': '2026-06-28',
-        }),
-        dict({
-          'average': None,
           'from': '2026-05-21',
           'maximum': None,
           'maximum_timestamp': None,
           'minimum': None,
           'minimum_timestamp': None,
           'resolution': 'day',
-          'sum': 3.0,
-          'to': '2026-06-16',
+          'sum': 4.0,
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -121255,12 +121019,8 @@
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.TOTAL: 'total'>,
       'timeline': list([
         dict({
-          'from': '2026-06-17',
-          'to': '2026-06-28',
-        }),
-        dict({
           'from': '2026-05-21',
-          'to': '2026-06-16',
+          'to': '2026-06-28',
         }),
       ]),
       <EntityStateAttribute.UNIT_OF_MEASUREMENT: 'unit_of_measurement'>: <UnitOfEnergy.KILO_WATT_HOUR: 'kWh'>,
@@ -122819,7 +122579,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Import Power (previous month)',
+    'original_name': 'Maximum import power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111113_last_month_peak_import_power',
@@ -122833,7 +122593,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111113) Maximum Import Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Haushalt (11111113) Maximum import power (previous month)',
       'meter_number': '5000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-06-01T00:00:00',
@@ -125458,7 +125218,7 @@
     }),
     'original_device_class': <SensorDeviceClass.POWER: 'power'>,
     'original_icon': None,
-    'original_name': 'Maximum Export Power (previous month)',
+    'original_name': 'Maximum export power (previous month)',
     'platform': 'netzooe_eservice',
     'previous_unique_id': None,
     'suggested_object_id': 'netzooe_eservice_at0000000000000000000000011111114_last_month_peak_export_power',
@@ -125472,7 +125232,7 @@
   StateSnapshot({
     'attributes': ReadOnlyDict({
       <EntityStateAttribute.DEVICE_CLASS: 'device_class'>: 'power',
-      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111114) Maximum Export Power (previous month)',
+      <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Photovoltaik (11111114) Maximum export power (previous month)',
       'meter_number': '6000000',
       <SensorEntityCapabilityAttribute.STATE_CLASS: 'state_class'>: <SensorStateClass.MEASUREMENT: 'measurement'>,
       'timestamp': '2026-05-01T00:00:00',
